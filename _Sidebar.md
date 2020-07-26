@@ -6,7 +6,7 @@
   * [Main Code Contents](https://github.com/team-stack-underflow/runnable-frontend/wiki/Main-Code-Contents)
 <b/>
 
-* [App Features](https://github.com/team-stack-underflow/runnable-frontend/wiki/App-Features)
+* [App Features and Implementations](https://github.com/team-stack-underflow/runnable-frontend/wiki/App-Features-and-Implementations)
   * [User Input and Program Output](https://github.com/team-stack-underflow/runnable-frontend/wiki/User-Input-and-Program-Output)
   * [File Storage](https://github.com/team-stack-underflow/runnable-frontend/wiki/File-Storage)
   * [Auto Save](https://github.com/team-stack-underflow/runnable-frontend/wiki/Auto-Save)
