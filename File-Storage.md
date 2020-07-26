@@ -2,7 +2,7 @@
 
 Runnable allows users to save and load code files from their mobile device storage, provided that storage access is approved by the user.
 
-We use the [standard Flutter method](https://flutter.dev/docs/cookbook/persistence/reading-writing-files) to create a directory to save files made by the app. Alternatively, we use a file picker to allow the user to specify a directory of their choice, and we remember this choice by [storing it](https://flutter.dev/docs/cookbook/persistence/key-value) in the app files.
+We use the [standard Flutter method](https://flutter.dev/docs/cookbook/persistence/reading-writing-files) to create a directory to save files made by the app. Additionally, we use a file picker to allow the user to specify a directory of their choice, and we remember this choice by [storing it](https://flutter.dev/docs/cookbook/persistence/key-value) in the app files.
 
 Packages used:
 
